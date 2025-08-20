@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    .Space{
+      background-color: springgreen;
+      border: 2px solid black;
+      border-radius: 5px;
+      height: 30px;
+      width: 100px;
+      cursor: pointer;
+    }
+
+    .Space{
+      background-color: springgreen;
+      border: 2px solid black;
+      border-radius: 5px;
+      height: 30px;
+      width: 100px;
+      cursor: pointer;
+    }
+    .Space{
+      background-color: springgreen;
+      border: 2px solid black;
+      border-radius: 5px;
+      height: 30px;
+      width: 100px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <script>
+  
+    console.log(num);
+  </script>
+
+  
+    <h1>Stone paper Scissors game</h1>
+    <p> click one of tthe follwing  play the game</p>
+    <button class="Space" onclick="
+    let computerchoisce = Math.floor(Math.random() * 3 + 1);
+    let computerchoiscetext;
+    if (computerchoisce === 1) {
+        computerchoiscetext = `🪨Rock`;
+    } else if (computerchoisce === 2) {
+        computerchoiscetext = `🧻Paper`;
+    } else {
+        computerchoiscetext = `✂️Scissors`;
+    }
+    document.querySelector('.this').innerHTML = `You chose 🪨Rock.<br> Computer chose ${computerchoiscetext}.`;
+">🪨Rock</button>
+
+    <button class="Space"  onclick=" document.querySelector('.this').innerHTML='You chose 🧻 Ppaer '
+    "
+    >🧻 Ppaer</button>
+    <button class="Space"  onclick=" document.querySelector('.this').innerHTML='You chose ✂️ Scissors '
+    ">✂️ Scissors</button>
+    <h1 class="this"></h1>
+    
+<script>
+  
+</script>
+
+</body>
+</html>

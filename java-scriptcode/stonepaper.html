@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    .m1{
+      background-color: aqua;
+      border: 2px solid black;
+      border-radius: 2px;
+      height: 33px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <h1>this is stone paper  Scissors Game :-</h1>
+     <button class="m1"  onclick="
+     let randomchoise =Math.floor(Math.random() * 3 + 1);
+     let computerchoise;
+     if(randomchoise === 1){
+      computerchoise =`🪨Stone`;
+     }else if(randomchoise === 2){
+       computerchoise =`🧻Paper`;
+     }else{
+        computerchoise =`✂️Scissors`;
+     }
+
+     
+     
+     
+     document.querySelector('#m2').innerHTML=`You choose 🪨Stone'  <br>" computerchoise`; >🪨Stone</button>
+     <button class="m1" onclick="document.querySelector('#m2').innerHTML='You choose 🧻Paper'  "; >🧻Paper</button>
+     <button class="m1" onclick="document.querySelector('#m2').innerHTML='You choose ✂️Scissors'"; >✂️Scissors</button>
+    <h4 id="m2" onclick=""></h4>
+  
+</body>
+</html>

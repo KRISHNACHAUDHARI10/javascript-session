@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  
+  <script>
+
+   
+    let product={
+      comney:'nike',
+      price:250,
+      avthis:4.5,
+      numberofthis:37,
+      rating : {
+        fivestar:10,
+        fourstar:5,
+        threestar:3,
+        twostar:2,
+        onestar:2,  
+        showrating:function(){
+          let totalrating = this.fivestar+ this.fourstar+ this.threestar+this.twostar+this.onestar;
+          console.log('Total this'+totalrating);
+          let avthis=(5*this.fivestar+4* this.fourstar+ 3*this.threestar+2*this.twostar+1*this.onestar)/totalrating;
+          console.log('avrag this'+avthis);
+         }
+         
+       }
+      
+    };
+    product.rating.showrating();
+
+
+   
+  
+   
+  </script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    body{
+      margin: 0px;
+      padding: 0px;
+      
+    }
+
+    h1{
+     background-color: orange;
+     height: 40px;
+     width: 650px;
+     text-align: center;
+     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+     
+     margin-left: 15px;
+     border-radius: 8px;
+     cursor: pointer;
+    }
+    .btn{
+      cursor: pointer;
+       height: 35px;
+       width: 150px;
+       margin: 5px;
+       background-color: rgb(30, 255, 0);
+      border-radius: 5px;
+      font-size: 19px;
+      color: rgb(0, 0, 0);
+    }
+  </style>
+</head>
+<body>
+  <h1>this is stone-papaer-Scissors Games</h1>
+  <button class="btn" id="logo" onclick="
+  let randomchoise =Math.floor(Math.random() * 3 + 1);
+  let computerchoise;
+  if(randomchoise == 1){
+    computerchoise = '👊 Stone';
+
+  }
+  else if(randomchoise == 2){
+      computerchoise = '✋ Ppaer';
+
+  }
+  else{
+        computerchoise = '✂️Scissors';
+ }
+
+  
+  
+  document.querySelector('#stone').innerHTML=`user choise 👊 Stone <br>Computer  choise ${  computerchoise} `;
+  
+  ">👊 Stone</button>
+  <button class="btn" id="logo" onclick="
+  document.querySelector('#stone').innerHTML='this is stone ✋ Ppaer';
+  ">✋ Ppaer</button>
+  <button class="btn" id="logo" onclick="document.querySelector('#stone').innerHTML='this is stone ✂️Scissors';">✂️Scissors </button>
+  <h2 id="stone"></h2>
+  <script>
+
+      
+    
+     
+
+
+  </script>
+
+</body>
+</html>

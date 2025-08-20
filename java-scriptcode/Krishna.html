@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    button{
+      margin: 5px;
+    }
+    .change{
+      height: 25px;
+      width: 150px;
+      text-align: center;
+      border: 2px solid black;
+    }
+  </style>
+</head>
+<body>
+     <button onclick="mymodule()">Click Here</button>  
+     <button onclick="remove()">Click Here</button>  
+     
+     <div class="change"></div>
+     <script>
+       
+      function  mymodule(){
+          document.querySelector('.change').innerHTML ="krishna chaudhari";     
+          
+        }
+        function  remove(){
+          document.querySelector('.change').innerHTML ="";     
+          
+        }
+       mymodule();
+
+      </script>
+</body>
+</html>

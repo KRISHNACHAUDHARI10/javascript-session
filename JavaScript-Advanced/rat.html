@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>jQuery Button Example</title>
+    <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+    <style>
+        #resultBox {
+            width: 200px;
+            height: 50px;
+            text-align: center;
+            line-height: 50px;
+            font-size: 20px;
+            font-weight: bold;
+            border: 5px solid rgb(0, 0, 0); /* Add border */
+            background-color: lightyellow; /* Box color */
+            margin-top: 20px;
+            display: none; /* Initially hidden */
+        }
+    </style>
+</head>
+<body>
+
+    <button id="calculateBtn">Calculate Total Rating</button>
+    <div id="resultBox"></div>
+    <script>
+        $(document).ready(function () {
+            let product = {
+                rating: {
+                    fivestar: 8,
+                    fourstar: 3,
+                    threestar: 4,
+                    twostar: 3,
+                    onestar: 2,
+                }
+            };
+
+            $("#calculateBtn").click(function () {
+                let rating = product.rating;
+                let totalRating = rating.fivestar + rating.fourstar + rating.threestar + rating.twostar + rating.onestar;
+                
+                $("#resultBox").text("Total: " + totalRating).fadeIn(); 
+              
+            });
+        }); 
+    </script>
+
+</body>
+</html>
